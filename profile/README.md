@@ -1,10 +1,18 @@
-### SSHBay
+# SSHBay
 
-**Calm, native desktop workspace for managing Linux servers over OpenSSH.**
+SSHBay is an open-source Windows x64 app for managing Linux servers over native OpenSSH.
 
-SSHBay connects through native OpenSSH (`ssh.exe`), trusts only host keys already pinned in `~/.ssh/known_hosts`, never asks for or stores SSH passphrases or `sudo` passwords, and never modifies `~/.ssh/config` or `~/.ssh/known_hosts`.
+**[Download the Windows installer (v0.1.4, .exe)](https://github.com/SSHBay/sshbay/releases/download/v0.1.4/SSHBay_0.1.4_x64-setup.exe)** · [Latest release (.msi and checksums)](https://github.com/SSHBay/sshbay/releases/latest) · [Quickstart](https://github.com/SSHBay/sshbay/blob/main/docs/QUICKSTART.md)
 
-- **Open Source (`Apache-2.0`):** [SSHBay/sshbay](https://github.com/SSHBay/sshbay) - Windows x64 `v0.1.0` available (`NSIS .exe` and `WiX .msi` with `SHA256SUMS.txt`); macOS and Linux builds are planned.
-- **Quick install (Windows PowerShell):** `irm https://sshbay.com/install.ps1 | iex`
-- **Core workspace:** Fleet metrics & SQLite history, systemd/Docker/Podman workloads & Compose actions, live log streaming, guided Ubuntu helper updates with SHA-256 dry-run previews, ConPTY split/broadcast terminal, dual-pane SFTP (`SSHBay Commander`), SSH tunnels (`-L`/`-R`/`-D`), and 1-click RDP-over-SSH tunnels.
-- **Links:** [sshbay.com](https://sshbay.com) · [Latest Release](https://github.com/SSHBay/sshbay/releases/latest) · [Quickstart](https://github.com/SSHBay/sshbay/blob/main/docs/QUICKSTART.md) · [Discussions](https://github.com/SSHBay/sshbay/discussions) · [Security Policy](https://github.com/SSHBay/sshbay/blob/main/SECURITY.md) · [SSHBay Pro (Planned)](https://sshbay.com/pro)
+## Features
+
+- **Fleet overview.** See live CPU, memory, disk usage and uptime across your servers, with local history for each host.
+- **SSH terminal.** Work in split panes, search scrollback and reuse saved commands.
+- **File transfers.** Browse and transfer files between your PC and servers with SSHBay Commander's dual-pane file manager.
+- **Services and containers.** Inspect systemd services, manage Docker and Podman workloads and stream live logs.
+- **Ubuntu updates.** Preview supported APT updates before applying them through the SSHBay remote helper.
+- **SSH tunnels and RDP.** Manage port forwards and open Windows Remote Desktop sessions over SSH.
+
+[Source code](https://github.com/SSHBay/sshbay) · [Apache 2.0 license](https://github.com/SSHBay/sshbay/blob/main/LICENSE) · [Website](https://sshbay.com) · [Discussions](https://github.com/SSHBay/sshbay/discussions) · [Security policy](https://github.com/SSHBay/sshbay/blob/main/SECURITY.md)
+
+See our plans for [native macOS and Linux apps](https://github.com/SSHBay/sshbay/blob/main/docs/FEATURE_ROADMAP.md#11-future-development-opportunities) and [SSHBay Pro](https://sshbay.com/pro).
