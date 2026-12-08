@@ -1,10 +1,10 @@
-# SSHBay
+## SSHBay for Windows
 
 SSHBay is an open-source Windows x64 app for managing Linux servers over native OpenSSH.
 
 **[Download the Windows installer (v0.1.4, .exe)](https://github.com/SSHBay/sshbay/releases/download/v0.1.4/SSHBay_0.1.4_x64-setup.exe)** · [Latest release (.msi and checksums)](https://github.com/SSHBay/sshbay/releases/latest) · [Quickstart](https://github.com/SSHBay/sshbay/blob/main/docs/QUICKSTART.md)
 
-## Features
+### Features
 
 - **Fleet overview.** See live CPU, memory, disk usage and uptime across your servers, with local history for each host.
 - **SSH terminal.** Work in split panes, search scrollback and reuse saved commands.
